@@ -1,10 +1,10 @@
 {
  "start": "2026-11-16",
- "asof": "2026-12-11",
- "days_logged": 18,
- "signals": 26,
- "book_return": -0.02106591497397392,
- "spy_return": -0.06506093482975772,
+ "asof": "2026-12-15",
+ "days_logged": 19,
+ "signals": 34,
+ "book_return": -0.03559634267723333,
+ "spy_return": -0.07805189133174106,
  "series": {
   "dates": [
    "2026-11-16",
@@ -25,7 +25,9 @@
    "2026-12-08",
    "2026-12-09",
    "2026-12-10",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-14",
+   "2026-12-15"
   ],
   "book": [
    1.0,
@@ -46,7 +48,9 @@
    1.006956,
    1.008766,
    0.98883,
-   0.978934
+   0.978934,
+   0.971926,
+   0.964404
   ],
   "spy": [
    0.980885,
@@ -67,66 +71,12 @@
    0.960218,
    0.960735,
    0.932566,
-   0.934939
+   0.934939,
+   0.92452,
+   0.921948
   ]
  },
  "recent_signals": [
-  {
-   "date": "2026-11-30",
-   "ticker": "UNH",
-   "prob": 0.648,
-   "agree": 4,
-   "entry_close": 355.13
-  },
-  {
-   "date": "2026-11-30",
-   "ticker": "XLK",
-   "prob": 0.644,
-   "agree": 4,
-   "entry_close": 161.85
-  },
-  {
-   "date": "2026-11-30",
-   "ticker": "XOM",
-   "prob": 0.624,
-   "agree": 4,
-   "entry_close": 161.5
-  },
-  {
-   "date": "2026-12-02",
-   "ticker": "MSFT",
-   "prob": 0.623,
-   "agree": 4,
-   "entry_close": 474.685
-  },
-  {
-   "date": "2026-12-03",
-   "ticker": "JNJ",
-   "prob": 0.623,
-   "agree": 4,
-   "entry_close": 264.38
-  },
-  {
-   "date": "2026-12-03",
-   "ticker": "XOM",
-   "prob": 0.621,
-   "agree": 4,
-   "entry_close": 161.37
-  },
-  {
-   "date": "2026-12-08",
-   "ticker": "SPY",
-   "prob": 0.622,
-   "agree": 4,
-   "entry_close": 724.36
-  },
-  {
-   "date": "2026-12-10",
-   "ticker": "DE",
-   "prob": 0.639,
-   "agree": 4,
-   "entry_close": 634.52
-  },
   {
    "date": "2026-12-10",
    "ticker": "XLV",
@@ -154,6 +104,62 @@
    "prob": 0.603,
    "agree": 4,
    "entry_close": 338.65
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "XLE",
+   "prob": 0.656,
+   "agree": 4,
+   "entry_close": 57.605
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "XLV",
+   "prob": 0.637,
+   "agree": 4,
+   "entry_close": 176.41
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "DE",
+   "prob": 0.637,
+   "agree": 4,
+   "entry_close": 613.1
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "XOM",
+   "prob": 0.637,
+   "agree": 4,
+   "entry_close": 148.72
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "XLP",
+   "prob": 0.62,
+   "agree": 4,
+   "entry_close": 88.625
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "JNJ",
+   "prob": 0.62,
+   "agree": 4,
+   "entry_close": 254.88
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "HD",
+   "prob": 0.602,
+   "agree": 4,
+   "entry_close": 334.724
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "AAPL",
+   "prob": 0.602,
+   "agree": 5,
+   "entry_close": 329.3967
   }
  ]
 }
